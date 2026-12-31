@@ -31,5 +31,10 @@
     "typescript": "6.0.3",
     "vite": "8.4.4",
     "vitest": "5.0.5"
+  },
+  "overrides": {
+    "rimraf": {
+      "glob": "^15.0.14"
+    }
   }
 }
